@@ -37,7 +37,7 @@ flowchart LR
 1. 建立 AlloyDB Express 實例：到 Google Cloud Console → AlloyDB，
    建立 Express 實例（秒級建立、閒置自動暫停），記下連線資訊。
    若需要 GCP credit，可至 goo.gle/community-cloud-request 申請。
-2. 點上方按鈕在 Colab 開啟 Notebook（連結指向本 repo 的 Notebook）。
+2. 在 Colab 開啟 Notebook：[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/doggy8088/alloydb-agent-memory-zhtw/blob/main/notebooks/alloydb_agent_memory_zhtw.ipynb)
 3. 在 Colab 左側金鑰（userdata）新增 `ALLOYDB_DSN` 與 `GEMINI_API_KEY`，不要把金鑰寫進 Notebook。
 4. 依序執行 `notebooks/alloydb_agent_memory_zhtw.ipynb` 每一節。
 
