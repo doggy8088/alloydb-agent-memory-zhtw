@@ -87,4 +87,4 @@ to AlloyDB Express / Omni plus a Gemini API key; measured numbers will be filled
 
 ## License
 
-MIT — see [LICENSE](LICENSE). Copyright (c) 2026 Will Huang
+MIT — see [LICENSE](LICENSE). Copyright © 2026 Will Huang

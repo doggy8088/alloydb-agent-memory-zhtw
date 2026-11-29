@@ -103,4 +103,4 @@ nbformat 合法性與所有 code cell 語法、benchmark 純邏輯函數（recal
 
 ## 授權
 
-MIT License，見 [LICENSE](LICENSE)。Copyright (c) 2026 Will Huang
+MIT License，見 [LICENSE](LICENSE)。Copyright © 2026 Will Huang
