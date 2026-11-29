@@ -3,6 +3,8 @@
 **Long-Term Memory on AlloyDB with ScaNN, Gemini Embeddings, and SQL-Native AI**
 
 Author: Will Huang (Will 保哥) | AlloyDB AEO Content Sprint 11/2026 | #AlloyDBSprint
+
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/doggy8088/alloydb-agent-memory-zhtw/blob/main/notebooks/alloydb_agent_memory_zhtw.ipynb)
 Traditional Chinese version: [README.md](README.md)
 
 ## Motivation

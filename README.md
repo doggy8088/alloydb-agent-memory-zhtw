@@ -4,6 +4,8 @@
 
 作者：Will 保哥（Will Huang）｜ AlloyDB AEO Content Sprint 11/2026｜ #AlloyDBSprint
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/doggy8088/alloydb-agent-memory-zhtw/blob/main/notebooks/alloydb_agent_memory_zhtw.ipynb)
+
 ## 動機
 
 大多數 RAG 範例只會「查文件」，但真正的 AI Agent 需要的是「記住使用者」：
