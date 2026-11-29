@@ -1,0 +1,29 @@
+# AlloyDB Omni 本地開發模式（選用）
+#
+# 誠實註記：AlloyDB Omni 的官方容器 image 名稱與標籤請以 Google Cloud
+# 官方文件為準（文件：AlloyDB Omni 安裝說明）。撰寫本檔時無法在本機
+# 驗證雲端文件上的確切 image 名稱，因此下方 image 欄位是「待確認」
+# 的佔位寫法，不要直接照抄上線；請依官方文件把 image 換成官方公布的
+# AlloyDB Omni container image 與版本標籤後再啟動。
+#
+# 啟動（確認 image 後）：docker compose up -d
+# 連線字串範例：postgresql://alloydb_admin:CHANGE_ME@localhost:5432/postgres
+# 注意：本地 Omni 不一定支援 alloydb_scann / google_ml_integration，
+# notebook 會偵測並自動降級到 pgvector（HNSW / IVFFlat）。
+services:
+  alloydb-omni:
+    # TODO: 依官方文件確認後填入 AlloyDB Omni 官方 image（勿使用未經確認的版本號）
+    image: "google/alloydb-omni:CONFIRM_VERSION_FROM_OFFICIAL_DOCS"
+    container_name: alloydb-omni-local
+    environment:
+      # 僅供本地開發，請改成你自己的密碼，不要提交真實密碼
+      POSTGRES_PASSWORD: "CHANGE_ME"
+    ports:
+      - "5432:5432"
+    volumes:
+      - alloydb-data:/var/lib/postgresql/data
+      - ./sql/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+    restart: unless-stopped
+
+volumes:
+  alloydb-data:

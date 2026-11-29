@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+*.key
+secrets/
+.DS_Store
+.venv/
+venv/
+# benchmark 原始輸出可重跑產生；保留一份範例結果時請改名為 benchmark_results.example.csv
+results/*.local.csv
